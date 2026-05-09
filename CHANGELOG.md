@@ -2,7 +2,7 @@
 
 ## 1.0.0
 
-Initial `docskin` release.
+Initial `dcss` release.
 
 Includes:
 

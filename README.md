@@ -1,12 +1,12 @@
-# docskin
+# dcss
 
-`docskin` is a small shared CSS layer for static HTML documents.
+`dcss` is a small shared CSS layer for static HTML documents.
 
 Use it when several repos should share the same visual system but keep their own content, page structure, and small local overrides.
 
 ## Name
 
-`docskin` is deliberately Unix-style: short, lowercase, one word, easy to type, and descriptive enough to remember.
+`dcss` is short for document CSS: lowercase, easy to type, and specific to the repository's purpose.
 
 ## Repository layout
 
@@ -21,13 +21,13 @@ Makefile      build, clean, and preview commands
 The public URLs are intended to look like this after enabling GitHub Pages from the repository root:
 
 ```html
-<link rel="stylesheet" href="https://njlane314.github.io/docskin/v1/style.css">
+<link rel="stylesheet" href="https://njlane314.github.io/dcss/v1/style.css">
 ```
 
 or, for automatic updates:
 
 ```html
-<link rel="stylesheet" href="https://njlane314.github.io/docskin/latest/style.css">
+<link rel="stylesheet" href="https://njlane314.github.io/dcss/latest/style.css">
 ```
 
 Use `v1` for controlled stability. Use `latest` only when both consuming sites should update immediately after each push to this repo.
@@ -38,7 +38,7 @@ In `grid` or `nobody`, replace duplicated style blocks with:
 
 ```html
 <head>
-  <link rel="stylesheet" href="https://njlane314.github.io/docskin/v1/style.css">
+  <link rel="stylesheet" href="https://njlane314.github.io/dcss/v1/style.css">
   <link rel="stylesheet" href="./local.css">
 </head>
 ```
@@ -51,7 +51,7 @@ Then keep project-specific overrides in `local.css`:
 }
 ```
 
-Load local CSS after `docskin` so overrides win by normal cascade order.
+Load local CSS after `dcss` so overrides win by normal cascade order.
 
 ## CSS contract
 
@@ -112,7 +112,7 @@ git add .
 git commit -m "initial import"
 ```
 
-Create a GitHub repo named `docskin`, push it, then enable GitHub Pages with:
+Create a GitHub repo named `dcss`, push it, then enable GitHub Pages with:
 
 ```text
 Settings → Pages → Build and deployment → Deploy from a branch → main / root
@@ -121,7 +121,7 @@ Settings → Pages → Build and deployment → Deploy from a branch → main / 
 After Pages is active, use:
 
 ```html
-<link rel="stylesheet" href="https://njlane314.github.io/docskin/v1/style.css">
+<link rel="stylesheet" href="https://njlane314.github.io/dcss/v1/style.css">
 ```
 
 ## Versioning policy

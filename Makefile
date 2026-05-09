@@ -15,5 +15,5 @@ preview: build
 	python3 -m http.server 8000
 
 status:
-	@printf 'docskin %s\n' "$$(cat VERSION)"
+	@printf 'dcss %s\n' "$$(cat VERSION)"
 	@find src -maxdepth 1 -name '*.css' -print | sort
