@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>docskin preview</title>
+  <link rel="stylesheet" href="../v1/style.css">
+  <link rel="stylesheet" href="./local.css">
+</head>
+<body>
+  <main class="page stack" style="--stack-gap: var(--ds-space-10)">
+    <nav class="nav">
+      <a href="../">docskin</a>
+      <div class="nav-links">
+        <a href="#components">Components</a>
+        <a href="#usage">Usage</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">Shared CSS for static HTML</p>
+      <h1>A common visual skin for several repos.</h1>
+      <p class="measure muted">Use one small CSS repository to standardise HTML documents across projects while keeping local overrides in each consuming repo.</p>
+      <div class="cluster">
+        <a class="button" href="#usage">Use it</a>
+        <a class="button" data-variant="ghost" href="#components">See components</a>
+      </div>
+    </section>
+
+    <section id="components" class="grid">
+      <article class="card stack">
+        <span class="badge">Card</span>
+        <h2>Reusable blocks</h2>
+        <p class="muted">Cards, buttons, badges, callouts, grids, and simple layout primitives are available without JavaScript.</p>
+      </article>
+
+      <article class="card stack" data-elevated="true">
+        <span class="badge">Tokens</span>
+        <h2>Override safely</h2>
+        <p class="muted">Change colours, spacing, radii, and page width by overriding custom properties in local CSS.</p>
+      </article>
+    </section>
+
+    <section id="usage" class="callout stack">
+      <h2>Consumer markup</h2>
+      <p class="muted">Load the shared CSS first, then local overrides.</p>
+      <pre><code>&lt;link rel="stylesheet" href="https://YOUR_USERNAME.github.io/docskin/v1/style.css"&gt;
+&lt;link rel="stylesheet" href="./local.css"&gt;</code></pre>
+    </section>
+  </main>
+</body>
+</html>
